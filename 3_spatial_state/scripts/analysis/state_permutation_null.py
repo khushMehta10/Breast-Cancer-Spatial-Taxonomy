@@ -8,8 +8,9 @@ Two jobs:
           window. Any mismatch is printed with the values that caused it.
 
   PART 2  With a fixed seed, shuffle each metric independently within its
-          slide, reapply the definitions, and report observed rate, null mean,
-          upper bound of the null 95% interval, ratio and an empirical p-value for each state.
+          slide, reapply the definitions, and report the observed rate, null
+          mean, upper bound of the null 95% interval, ratio and an empirical
+          p-value for each state.
 
 Read-only. Writes nothing.
 

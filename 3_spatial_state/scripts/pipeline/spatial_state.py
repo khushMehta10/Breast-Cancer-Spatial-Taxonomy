@@ -8,9 +8,10 @@ Every condition of a state must hold. Windows meeting none are reported as
 
   isolated    low abundance AND low self-interaction AND no clustering
               (the 25-50 um condition below does not hold, and L - r is
-              not positive at any radius >= 100). Also windows holding fewer cells than Ripley's
-              L requires, which cannot be clustered in any meaningful sense;
-              isolated_reason records which route.
+              not positive at any radius >= 100). Also windows holding
+              fewer cells than Ripley's L requires, which cannot be
+              clustered in any meaningful sense; isolated_reason records
+              which route.
 
   dispersed   moderate abundance
               AND heterotypic interaction above its within-slide median
@@ -36,9 +37,9 @@ complete spatial randomness. The sign is therefore interpretable without
 choosing anything: positive means more neighbors within r than random
 placement would give. States are separated by WHICH radii are positive.
 
-Magnitude is deliberately not used. L - r is centered on zero under CSR at any
-sample size, but its sampling spread shrinks as n grows, so a
-window holding 60 cells produces larger values from noise alone than a
+Magnitude is deliberately not used. L - r is centered on zero under CSR at
+any sample size, but its sampling spread shrinks as n grows, so a window
+holding 60 cells produces larger values from noise alone than a
 window holding 2,000 produces from real clustering. Cell counts here run
 from 50 to 2,868. Thresholding on magnitude would partly sort windows by
 density rather than by arrangement. Testing magnitude properly needs Monte

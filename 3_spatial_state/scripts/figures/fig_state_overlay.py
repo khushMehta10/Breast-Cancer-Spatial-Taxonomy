@@ -225,7 +225,7 @@ def load_cells(path):
                     )
                 )
             return out
-        sys.exit(f"unrecognised JSON in {path}")
+        sys.exit(f"unrecognized JSON in {path}")
     df = pd.read_parquet(path) if path.suffix == ".parquet" else pd.read_csv(path)
     cols = {c.lower(): c for c in df.columns}
     ck = next((cols[k] for k in CONTOUR_KEYS if k in cols), None)

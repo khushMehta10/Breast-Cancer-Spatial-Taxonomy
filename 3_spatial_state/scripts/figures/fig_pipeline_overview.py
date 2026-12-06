@@ -1,12 +1,12 @@
 """Overview figure of the pipeline.
 
-Stages: WSI -> 500 um windows -> CellViT (five phenotypes, immune and tumor highlighted) ->
-ATHENA features -> spatial state definition.
+Stages: WSI -> 500 um windows -> CellViT (five phenotypes, immune and tumor
+highlighted) -> ATHENA features -> spatial state definition.
 
-The ATHENA panel shows the six quantities named in Methods 3.2, each labeled
-with the symbol used in the text: abundance, self-interaction, cross-population
-interaction, directed infiltration, graph modularity, and the Ripley
-clustering statistic evaluated at five radii.
+The ATHENA panel shows six quantities, each labeled with its symbol:
+abundance, self-interaction, cross-population interaction, directed
+infiltration, graph modularity, and the Ripley clustering statistic
+evaluated at five radii.
 
 Immune is Okabe-Ito bluish green and tumor vermilion, matching the H&E
 overlay figure.

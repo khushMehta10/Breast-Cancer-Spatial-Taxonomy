@@ -185,10 +185,10 @@ def assign(df):
     q_distant = both & contact_lo & clustered_i & clustered_c & hi["modular"]
     # Bordering tests immune->tumor infiltration only. The tumor->immune
     # direction is undefined in 86% of candidate windows, because a sparse
-    # tumor compartment forms no tumor-to-tumor edges and the ratio has a zero denominator.
-    # Requiring an organized immune body in its place keeps the meaning of
-    # the state, contact without penetration, without ever naming a window
-    # on the basis of a value that was not measured.
+    # tumor compartment forms no tumor-to-tumor edges and the ratio has a
+    # zero denominator. Requiring an organized immune body in its place
+    # keeps the meaning of the state, contact without penetration, without
+    # ever naming a window on the basis of a value that was not measured.
     if TUMOR_COUNT_COL in df.columns:
         tumor_group = df[TUMOR_COUNT_COL].to_numpy(float) >= BORDER_MIN_TUMOR
     else:

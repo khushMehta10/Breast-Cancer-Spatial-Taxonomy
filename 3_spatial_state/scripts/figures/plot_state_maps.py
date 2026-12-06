@@ -209,7 +209,7 @@ def render_slide(slide_id):
         if by_state.get(s, 0)
     )
     print(
-        f"{slide_id}: {len(df)} windows ({summary or 'none named'}, "
+        f"{slide_id}: {len(df)} windows ({summary or 'none labeled'}, "
         f"hatched={n_hatch}) -> {out.name}"
     )
 

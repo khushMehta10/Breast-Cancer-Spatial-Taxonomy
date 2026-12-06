@@ -1,7 +1,6 @@
 """
-Step 6: engagement of immune and cancer with the connective and epithelial
-compartments,
-plus tumor and immune burden.
+Step 6: engagement of immune and cancer cells with the connective and
+epithelial compartments, plus tumor and immune burden.
 
 Measures immune interactions with connective and epithelial cells, the
 same for cancer, and the same again for infiltration. Connective is

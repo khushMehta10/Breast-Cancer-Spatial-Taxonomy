@@ -7,8 +7,8 @@ PART 1  Segment tissue from the H&E thumbnail (saturation threshold), trace
 PART 2  Draw one rectangle per WINDOW at its real xmin/xmax/ymin/ymax extent,
         colored by the infiltration score, with the tissue outline on top.
 
-Axes are transposed: Y horizontal, X vertical,
-X increasing downward. Horizontal colorbar below. All 12 directed pairs.
+Axes are transposed: Y horizontal, X vertical, X increasing downward.
+Horizontal colorbar below. All 12 directed pairs.
 
 Correctness guards (toggleable):
   CLIP_PCTILE    color ceiling percentile, so outliers don't flatten the map

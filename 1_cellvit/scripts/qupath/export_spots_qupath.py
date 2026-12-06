@@ -5,7 +5,8 @@ Make QuPath spot overlays for the three platforms.
   out: 1_cellvit/output/qupath_export/<SLIDE>_spots_qupath.geojson
 
 Spot radius is half the spot diameter (um) divided by the pixel size (um/px),
-both from the HEST metadata, so the circles are drawn at their true physical size on each slide.
+both from the HEST metadata, so the circles are drawn at their true physical
+size on each slide.
 
 Usage:
     python 1_cellvit/scripts/qupath/export_spots_qupath.py

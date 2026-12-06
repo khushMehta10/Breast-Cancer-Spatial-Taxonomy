@@ -1,8 +1,6 @@
 """
-Pull every number reported in the Results section directly from the
-pipeline output.
-
-Read-only. Prints the values reported in the Results section.
+Prints every number reported in the Results section, computed directly from
+the pipeline output. Read-only.
 
 The state, niche and dominance column names are detected automatically.
 """
@@ -96,7 +94,7 @@ for st in counts.index:
         named += n
     print(f"{str(st):26s}{n:9d}{100*n/n_co:12.1f}%{sl:8d}{n/sl if sl else 0:11.1f}")
 print("-" * 67)
-print(f'{"named total":26s}{named:9d}{100*named/n_co:12.1f}%')
+print(f'{"labeled total":26s}{named:9d}{100*named/n_co:12.1f}%')
 print(f'{"unnamed":26s}{n_co-named:9d}{100*(n_co-named)/n_co:12.1f}%')
 print()
 
